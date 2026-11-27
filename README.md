@@ -5,7 +5,7 @@ When does a US Gulf LNG cargo pay to go to Asia instead of Europe? One cargo fro
 **Site:** https://nathancouturier.github.io/jkm-ttf-arbitrage/ · **Note:** [two pages, PDF](JKM-TTF-Arbitrage-Research-Note.pdf)
 
 <!-- finding:start -->
-**Week to 18 November 2026.** JKM is 0.87 USD/MMBtu above TTF. At 31,500 USD a day, the last charter rate reported, on 2 October 2026, a cargo pays to go east above 0.33 via Panama and 0.96 via the Cape, so the arb is open via Panama only. A cargo delivered to Northwest Europe sells 0.75 under TTF; without that discount the levels would be 1.10 and 1.75. With the ship already paid for the levels are 0.14 and 0.51. The arb via Panama closes above a charter rate of 119,205 USD a day.
+**Week to 18 November 2026.** JKM is 0.87 USD/MMBtu above TTF. At 31,500 USD a day, the last charter rate reported, on 2 October 2026, a cargo pays to go east above 0.34 via Panama and 0.97 via the Cape, so the arb is open via Panama only. A cargo delivered to Northwest Europe sells 0.74 under TTF; without that discount the levels would be 1.10 and 1.75. With the ship already paid for the levels are 0.14 and 0.51. The arb via Panama closes above a charter rate of 118,395 USD a day.
 
 Since September 2020 the spread has cleared the level of the cheapest open route in 169 of 290 weeks at the reported charter rate (115 via the Cape alone), and in 227 with the ship already paid for. After a month with the arb open, 29 percent of US LNG left for Japan, South Korea, China and Taiwan, and 19 percent after a closed month; the gap is one of period (35 percent before 2022, when the arb was nearly always open; 17 against 19 since).
 <!-- finding:end -->
