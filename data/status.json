@@ -1,44 +1,44 @@
 {
  "charter_rate": {
-  "checked": "2026-12-04 11:10 UTC",
+  "checked": "2026-12-11 11:41 UTC",
   "last": "2026-10-02",
   "message": "no headline since 2026-10-02 states the rate",
   "ok": true
  },
  "doe_cargoes": {
-  "checked": "2026-12-04 11:10 UTC",
+  "checked": "2026-12-11 11:41 UTC",
   "last": "2026-09-30",
   "message": "no new row",
   "ok": true
  },
  "eia_weekly": {
-  "checked": "2026-12-04 11:10 UTC",
-  "last": "2026-12-02",
-  "message": "added the week to 2026-12-02: JKM 27.32, TTF 27.14",
+  "checked": "2026-12-11 11:40 UTC",
+  "last": "2026-12-09",
+  "message": "added the week to 2026-12-09: JKM 26.76, TTF 24.93",
   "ok": true
  },
  "henry_hub": {
-  "checked": "2026-12-04 11:10 UTC",
-  "last": "2026-12-01",
-  "message": "4 new rows",
+  "checked": "2026-12-11 11:40 UTC",
+  "last": "2026-12-08",
+  "message": "5 new rows",
   "ok": true
  },
  "sofr": {
-  "checked": "2026-12-04 11:10 UTC",
-  "last": "2026-12-02",
+  "checked": "2026-12-11 11:40 UTC",
+  "last": "2026-12-09",
   "message": "added 5 days",
   "ok": true
  },
  "usd_per_eur": {
-  "checked": "2026-12-04 11:10 UTC",
-  "last": "2026-11-23",
-  "message": "1 new rows",
+  "checked": "2026-12-11 11:40 UTC",
+  "last": "2026-12-04",
+  "message": "8 new rows",
   "ok": true
  },
  "usd_per_sdr": {
-  "checked": "2026-12-04 11:10 UTC",
-  "last": "2026-12-03",
-  "message": "4 new rows",
+  "checked": "2026-12-11 11:40 UTC",
+  "last": "2026-12-10",
+  "message": "5 new rows",
   "ok": true
  }
 }

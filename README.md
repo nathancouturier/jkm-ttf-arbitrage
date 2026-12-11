@@ -5,9 +5,9 @@ When does a US Gulf LNG cargo pay to go to Asia instead of Europe? One cargo fro
 **Site:** https://nathancouturier.github.io/jkm-ttf-arbitrage/ · **Note:** [two pages, PDF](JKM-TTF-Arbitrage-Research-Note.pdf)
 
 <!-- finding:start -->
-**Week to 2 December 2026.** JKM is 0.18 USD/MMBtu above TTF. At 31,500 USD a day, the last charter rate reported, on 2 October 2026, a cargo pays to go east above 0.32 via Panama and 0.93 via the Cape, so the arb is closed on both routes. A cargo delivered to Northwest Europe sells 0.74 under TTF; without that discount the levels would be 1.08 and 1.71. With the ship already paid for the levels are 0.13 and 0.48.
+**Week to 9 December 2026.** JKM is 1.83 USD/MMBtu above TTF. At 31,500 USD a day, the last charter rate reported, on 2 October 2026, a cargo pays to go east above 0.28 via Panama and 0.83 via the Cape, so the arb is open on both routes. A cargo delivered to Northwest Europe sells 0.74 under TTF; without that discount the levels would be 1.03 and 1.60. With the ship already paid for the levels are 0.09 and 0.37. The arb via Panama closes above a charter rate of 283,282 USD a day.
 
-Since September 2020 the spread has cleared the level of the cheapest open route in 169 of 291 weeks at the reported charter rate (115 via the Cape alone), and in 228 with the ship already paid for. After a month with the arb open, 29 percent of US LNG left for Japan, South Korea, China and Taiwan, and 19 percent after a closed month; the gap is one of period (35 percent before 2022, when the arb was nearly always open; 17 against 19 since).
+Since September 2020 the spread has cleared the level of the cheapest open route in 170 of 292 weeks at the reported charter rate (116 via the Cape alone), and in 229 with the ship already paid for. After a month with the arb open, 29 percent of US LNG left for Japan, South Korea, China and Taiwan, and 19 percent after a closed month; the gap is one of period (35 percent before 2022, when the arb was nearly always open; 17 against 19 since).
 <!-- finding:end -->
 
 <img src="assets/reroute-levels.png" alt="Reroute level by route against the charter rate" width="720">
